@@ -1,0 +1,139 @@
+body {
+
+  font-family: Arial, sans-serif;
+
+  background: linear-gradient(135deg, #89f7fe, #66a6ff);
+
+  display: flex;
+
+  justify-content: center;
+
+  align-items: center;
+
+  height: 100vh;
+
+  margin: 0;
+
+}
+
+.app {
+
+  background: white;
+
+  padding: 20px 30px;
+
+  border-radius: 12px;
+
+  box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+
+  width: 350px;
+
+  text-align: center;
+
+}
+
+h1 {
+
+  margin-bottom: 20px;
+
+}
+
+.input-section {
+
+  display: flex;
+
+  gap: 10px;
+
+  margin-bottom: 20px;
+
+}
+
+#taskInput {
+
+  flex: 1;
+
+  padding: 10px;
+
+  border: 2px solid #66a6ff;
+
+  border-radius: 8px;
+
+  font-size: 16px;
+
+}
+
+#addTaskBtn {
+
+  padding: 10px 15px;
+
+  background: #66a6ff;
+
+  border: none;
+
+  color: white;
+
+  font-weight: bold;
+
+  border-radius: 8px;
+
+  cursor: pointer;
+
+  transition: 0.2s;
+
+}
+
+#addTaskBtn:hover {
+
+  background: #4a8fff;
+
+}
+
+ul {
+
+  list-style: none;
+
+  padding: 0;
+
+}
+
+li {
+
+  background: #f1f1f1;
+
+  margin-bottom: 10px;
+
+  padding: 10px;
+
+  border-radius: 8px;
+
+  display: flex;
+
+  justify-content: space-between;
+
+  align-items: center;
+
+}
+
+li.completed {
+
+  text-decoration: line-through;
+
+  color: gray;
+
+}
+
+button.deleteBtn {
+
+  background: red;
+
+  border: none;
+
+  color: white;
+
+  border-radius: 6px;
+
+  padding: 5px 10px;
+
+  cursor: pointer;
+
+}
